@@ -10,6 +10,7 @@
 [![AI Engine: askai-python](https://img.shields.io/badge/AI%20Engine-askai--python-purple.svg)](https://pypi.org/project/askai-python/)
 [![Code Style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
+
 *A production-grade, extensible open-source software intelligence platform that analyzes software packages and repositories, discovers real-world adoption evidence, measures ecosystem health, tracks trends, and produces objective, evidence-based intelligence reports.*
 
 [Features](#features) • [Architecture](#architecture) • [Quickstart](#quickstart) • [CLI Usage](#cli-usage) • [Desktop App](#desktop-application) • [Developer API](#developer-api) • [AI Engine Integration](#ai-engine-integration-askai-python) • [Docker](#docker-deployment) • [Contributing](#contributing)
