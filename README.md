@@ -1,7 +1,6 @@
 <div align="center">
 
 # LibScope
-
 **Open-Source Software Intelligence. Beyond Downloads.**
 
 [![CI Pipeline](https://github.com/libscope/libscope/actions/workflows/ci.yml/badge.svg)](https://github.com/libscope/libscope/actions)
