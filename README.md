@@ -1,5 +1,4 @@
 <div align="center">
-
 # LibScope
 
 **Open-Source Software Intelligence. Beyond Downloads.**
